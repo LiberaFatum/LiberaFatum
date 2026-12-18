@@ -50,7 +50,7 @@
   <img alt="Claude Code: ≈ 34.1b tokens in the last year" src="claude-stats/contrib-light.png" width="778">
 </picture>
 
-**191&nbsp;active&nbsp;days** · longest&nbsp;streak&nbsp;**34&nbsp;days** · current&nbsp;streak&nbsp;**16&nbsp;days** · **≈&nbsp;$22.4k**&nbsp;in&nbsp;API&nbsp;prices<sup>*</sup>
+**192&nbsp;active&nbsp;days** · longest&nbsp;streak&nbsp;**34&nbsp;days** · current&nbsp;streak&nbsp;**17&nbsp;days** · **≈&nbsp;$22.4k**&nbsp;in&nbsp;API&nbsp;prices<sup>*</sup>
 
 <sub>* Tokens recomputed at Anthropic's public API list prices. Not an amount paid.</sub>
 
