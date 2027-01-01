@@ -47,10 +47,10 @@
   <source media="(prefers-color-scheme: dark)" srcset="claude-stats/contrib-17w-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="claude-stats/contrib-17w-light.png">
   <source srcset="claude-stats/contrib-17w-light.png">
-  <img alt="Claude Code: ≈ 36.1b tokens in the last year" src="claude-stats/contrib-light.png" width="778">
+  <img alt="Claude Code: ≈ 36.2b tokens in the last year" src="claude-stats/contrib-light.png" width="778">
 </picture>
 
-**205&nbsp;active&nbsp;days** · longest&nbsp;streak&nbsp;**34&nbsp;days** · current&nbsp;streak&nbsp;**30&nbsp;days** · **≈&nbsp;$22.9k**&nbsp;in&nbsp;API&nbsp;prices<sup>*</sup>
+**205&nbsp;active&nbsp;days** · longest&nbsp;streak&nbsp;**34&nbsp;days** · current&nbsp;streak&nbsp;**0&nbsp;days** · **≈&nbsp;$22.9k**&nbsp;in&nbsp;API&nbsp;prices<sup>*</sup>
 
 <sub>* Tokens recomputed at Anthropic's public API list prices. Not an amount paid.</sub>
 
